@@ -1,0 +1,17 @@
+{
+  "RecordedAtUtc": "2026-09-30T23:30:10.3941357+00:00",
+  "CPU": {
+    "Name": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 12
+  },
+  "OS": "Майкрософт Windows 11 Enterprise",
+  "GHC": "9.10.3",
+  "Repetitions": 5,
+  "BuildOptions": "-O2 -threaded -rtsopts",
+  "Clock": "GHC.Clock.getMonotonicTimeNSec",
+  "Scope": "Full solver including table preparation and forced result; excludes validation, printing and pre-run GC",
+  "Processes": "One fresh process per measurement; rotated configuration order",
+  "Baseline": "Sequential solver with -N1; parallel configurations change both solver and capabilities",
+  "Notes": "Desktop load is uncontrolled; results describe this run, not guaranteed speedup"
+}
